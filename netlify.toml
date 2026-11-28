@@ -1,0 +1,8 @@
+[build]
+  publish = "."
+  ignore = "git log -1 --pretty=%B | grep -q '\\[skip netlify\\]'"
+
+[[headers]]
+  for = "/sw.js"
+  [headers.values]
+    Cache-Control = "no-cache"

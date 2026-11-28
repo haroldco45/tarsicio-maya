@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>¿Se está poniendo viejo? · Tarsicio Maya</title>
+<meta name="description" content="Haga el test de Tarsicio Maya, escuche su sección de humor en Blu Radio y vea sus reels. App de fans hecha por Vibras Positivas HM.">
+<meta name="theme-color" content="#0b1d4d">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="img/icon-192.png">
+<link rel="apple-touch-icon" href="img/icon-192.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="¿Se está poniendo viejo? Haga el test de Tarsicio">
+<meta property="og:description" content="12 preguntas y le decimos qué tan viejo se está poniendo. Compártalo con la familia.">
+<meta property="og:image" content="https://tarsicio-maya.netlify.app/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://tarsicio-maya.netlify.app/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://tarsicio-maya.netlify.app/img/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="#inicio"><span class="dot"></span><span data-i18n="brand">Tarsicio al aire</span></a>
+  <nav>
+    <a href="#test" data-i18n="nav_test">El test</a>
+    <a href="#episodios" data-i18n="nav_eps">Episodios</a>
+    <a href="#reels">Reels</a>
+  </nav>
+  <button class="lang" id="lang" aria-label="Cambiar idioma">EN</button>
+</header>
+
+<main>
+  <section class="hero" id="inicio">
+    <div class="glow"></div>
+    <div class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <p class="kicker" data-i18n="kicker">Humor Blu Radio · @tarsiciomaya</p>
+    <h1><span data-i18n="h1a">¿Se está</span> <em data-i18n="h1b">poniendo</em> <span data-i18n="h1c">viejo?</span></h1>
+    <p class="lead" data-i18n="lead">Haga el test inspirado en la sección más famosa de Tarsicio, escuche los episodios de Blu y compártale el resultado a la familia.</p>
+    <div class="cta">
+      <a class="btn primary" href="#test" data-i18n="cta_test">Hacer el test</a>
+      <a class="btn ghost" href="#hoy" data-i18n="cta_hoy">Lo de hoy</a>
+    </div>
+    <div class="ticker" aria-hidden="true"><div class="ticker-track" id="ticker"></div></div>
+  </section>
+
+  <section class="hoy" id="hoy">
+    <div class="sec-head">
+      <h2 data-i18n="hoy_t">Hoy con Tarsicio</h2>
+      <button class="btn small" id="refresh" data-i18n="refresh">Actualizar</button>
+    </div>
+    <p class="stamp" id="stamp"></p>
+    <a class="hoy-card" id="hoyCard" target="_blank" rel="noopener">
+      <span class="live"><b></b><span data-i18n="ultimo">Último episodio</span></span>
+      <h3 id="hoyTitle">…</h3>
+      <span class="listen" data-i18n="escuchar">Escuchar en Blu Radio →</span>
+    </a>
+    <div class="mini-grid" id="hoyNews"></div>
+  </section>
+
+  <section class="test" id="test">
+    <div class="sec-head"><h2 data-i18n="test_t">El test de Tarsicio</h2><span class="count" id="qCount"></span></div>
+    <div class="progress"><span id="bar"></span></div>
+    <div class="quiz" id="quiz"></div>
+    <div class="result hidden" id="result">
+      <p class="kicker" data-i18n="res_k">Su resultado</p>
+      <div class="meter"><span id="pct">0</span><small>%</small></div>
+      <h3 id="resTitle"></h3>
+      <p id="resText"></p>
+      <canvas id="card" width="1080" height="1080" hidden></canvas>
+      <div class="cta">
+        <button class="btn primary" id="share" data-i18n="share">Compartir resultado</button>
+        <a class="btn ghost" id="wa" target="_blank" rel="noopener" data-i18n="wa">Mandar por WhatsApp</a>
+        <button class="btn ghost" id="again" data-i18n="again">Repetir</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="eps" id="episodios">
+    <div class="sec-head"><h2 data-i18n="eps_t">Episodios en Blu Radio</h2></div>
+    <input class="search" id="q" type="search" data-i18n-ph="buscar" placeholder="Buscar: natilla, enero, Maduro…">
+    <div class="chips" id="chips">
+      <button class="chip on" data-t="todos" data-i18n="todos">Todos</button>
+      <button class="chip" data-t="viejo" data-i18n="t_viejo">Se está poniendo viejo</button>
+      <button class="chip" data-t="navidad" data-i18n="t_navidad">Navidad</button>
+      <button class="chip" data-t="politica" data-i18n="t_politica">Política</button>
+    </div>
+    <ol class="list" id="list"></ol>
+  </section>
+
+  <section class="reels" id="reels">
+    <div class="sec-head"><h2 data-i18n="reels_t">Reels de @tarsiciomaya</h2></div>
+    <div class="reel-grid" id="reelGrid"></div>
+    <a class="btn primary wide" href="https://www.instagram.com/tarsiciomaya/" target="_blank" rel="noopener" data-i18n="ig">Seguir a @tarsiciomaya en Instagram</a>
+  </section>
+
+  <section class="news" id="noticias">
+    <div class="sec-head"><h2 data-i18n="news_t">Tarsicio en las noticias</h2></div>
+    <div class="news-list" id="newsList"></div>
+  </section>
+
+  <section class="aviso">
+    <p data-i18n="aviso">App de fans, no oficial. Los audios, nombres y contenidos pertenecen a Tarsicio Maya y a Blu Radio; aquí solo los enlazamos para que más gente los disfrute.</p>
+  </section>
+</main>
+
+<footer class="foot">
+  <p data-i18n="hecha">Hecha con cariño por</p>
+  <a href="https://vibraspositivashm.com" target="_blank" rel="noopener"><strong>Vibras Positivas HM</strong></a>
+  <a class="wa-foot" href="https://wa.me/573117700431?text=Hola%20Harold%2C%20quiero%20una%20app%20como%20la%20de%20Tarsicio" target="_blank" rel="noopener" data-i18n="quiero">¿Quiere una app así? 311 770 0431</a>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
