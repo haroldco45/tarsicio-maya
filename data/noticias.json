@@ -1,4 +1,41 @@
 {
-  "actualizado": "2026-11-28T05:15:00-05:00",
-  "noticias": []
+  "actualizado": "2026-11-28T13:23:43-05:00",
+  "noticias": [
+    {
+      "titulo": "Jorge Rausch, ‘El Flaco’ Solórzano y Tarsicio Maya llevan el podcast ‘Los Andropáusicos’ al teatro - Canal Trece",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQ3JrSXZEclJvdmNDVU0xMFgzSkdZWXEwMGhfb29LZnBCZ1Q0bWV2QmFGU3hPX0NiOXZKblBSZVJHZUJ3ZVBRRTYtZnhXeHJWMmNmYUwwcVFYQ2dpNU05Ymw1ZDMtVGNmY3BLWlhDWUhkYWpoSVJrVnlXaUd2ejVVRlNsZXJWUzR2ZzZfMTZ4YWJoWHpfQ0ZRVTZxVk9Ta2xiUklkaTVCSmNPQlhIbVhGZmUwdUpOVXRRUGIwUEk0amxjSk9sa2dNOA?oc=5",
+      "fecha": "Sat, 22 Aug 2026 07:00:00 GMT",
+      "medio": "Canal Trece"
+    },
+    {
+      "titulo": "Lo que las mujeres sospechan y los hombres callan después de los 40 - Vivir en El Poblado",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPU3Ffcmt2c21oVURic3gxZ2xSVXRnNU5QRWRUR3RiMjNVOWRac3h0enN5eXI4bk1xY2c3Y2tCTXNucVd1Zy1KenNyQ1ltUFhvRF9Ua2lfbEREUXhHcVc1a1hfdzhvakswamc5ZXIzcE03LUdkOUxjVXVLYjlkWGlPZg?oc=5",
+      "fecha": "Mon, 14 Sep 2026 07:00:00 GMT",
+      "medio": "Vivir en El Poblado"
+    },
+    {
+      "titulo": "El espectáculo ‘Los Andropáusicos’ llega al escenario: confesiones sin filtro para reírse de la vida después de los 40 - Infobae",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNRk94bllHUzRLMWtYUDJsMXotbzRFZlNESkg0T0lPOWFSa0JRT1hJR1gzVWJKLTdMMElGNDEtY19oNEdmb3NrVkpyeTh1ZGxDRktaLWdsRG44WWs2bWJ0YjRSN29ZM1o0bWtWWFd2OW9OVmxqZ2pmN3p4clRhczBBcmhERVF1WlBkeHZDaUx2aVZINmtEOU9KTWxzcW4yRDQxUVBaT1A3RXZzZ2g2RVhyTC1oNVY2Y1l3WEVSX0NZN19faHcyaU1KbWhYQnNrZTlIM0JSdnhjNWtnekdRdUMtaDF6MDhtVDh5dVBNN29ya2hLZ9IBjAJBVV95cUxNSFVobVBlSG1MdzB6V3k3ZEFiMVVmbmNHOWVOR2ljV3BPeVpYRDdXLTF1RS1rOFVlN3hlb3g5aGhkZWwyV0ZneWlxaFFWMjhkQm9ubFkyM3JEUmJZUTNIQUFUM290Tmp6UXVBanNkSUxGQmhZanJEMG4zVjl6a0dCTFhLcmpndmU5Zzh1dmtncVN3T1ZpVUMxanR2MGtKa1p2cm5fODFUX3d2bldwenZSejBxTlFiMjh2SUhTS0ZKeFFvbEFMckJCVjNQTmIxekE3UkxGbkxCY2pwVTROeURBMndTWEc0dzdYcENQZjh6NF9KSXlnTWVNN3drLTJYV2NDQjVpcmhDdmZLd2JS?oc=5",
+      "fecha": "Fri, 20 Mar 2026 07:00:00 GMT",
+      "medio": "Infobae"
+    },
+    {
+      "titulo": "El show de humor en Medellín que explica qué les ocurre a los hombres después de los 40 | El Colombiano - El Colombiano",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUldMM0l1VkpFQXVaWWhHbzhwMENpbFBfZ1JTWmNhNUltenAyNlppQU4wcjlCZXNRbjlPQWtnRE5kTmFGT0tvUm84RW40UXVnejRJM0dydG5oSzBUa2FTeUlURTlPdGFQcEUtdUgyLXNzOHZfcmlfODhDTUphV0U0Vlg0MDZQbmhMS1R1TVJpZ2vSAZYBQVVfeXFMTlNuWk5mdjNSZnV4MkktRUNTNzhlWUhUMnYzVUpock1JWE5VRnBkcUY5TUZsNmdBX2dyQmFUcy0zZmhkbERsMUlsY0RIMUlYVVpQLXNfS2t4V2tyWUwzczhaWFdTRlhfTHFyWGZXT3lwMEx5X2lkUGh6QkU1RW83ZjhQOGJuUFZSWEJ5THI1QUxvQWs2bU1B?oc=5",
+      "fecha": "Fri, 18 Sep 2026 07:00:00 GMT",
+      "medio": "El Colombiano"
+    },
+    {
+      "titulo": "‘Los Andropáusicos’ estarán en Bogotá, Cali y Medellín: detalles de fechas y boletería - El Tiempo",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbldhcExBVzJfNlFaZ0s1WXI3U3FJazZTaVpFSk9MbHRJLUR0VkdPcFpvajdTcGY2Tmk2UkNQR1FXZVRlN2JwVnVtQWZlaVc3Nm16aUQ1clpOVzY4QXVzZkZ4NXAyUkNEYzhFSGgzQUV6V0YzSnpqOExzcDBMUWFjZEFoQzhNNWZjOXg5SzIzRU10aWdOT3BSemJmek93R3hvY2llZmZDc2RwZVZzR0lVLUhIWXAwZUJRWXRGME52NlBmUG9fUVNlcTM0ZEc3c1JFMklEU0h30gHbAUFVX3lxTE1zLWxQYkd3b2dMeUl1Szc4bEd4djFHN3dYLVZuVW1UVEFISnl2d2xLZnJoRzZPNHJaV3p4d1RzSDIza01lQzBDZVJId0NJaWpmNEs4WTgtRVVFRDd2LVFRcEFYZHlyYTVUMWttZ2NvTzhnYV9sVkYtOXBEMmI3OVlNeC10WWN0dFEycHV5d3AtLVc2NWRsZUVoSmpiX2F4dWR5UkxMS21uQVhuREczdm5wRUNJTHhIOTdJZUJ4VkhyT29fTzR5WTQ2MHBUcWZFUHJDX2thY3dDVUd4OA?oc=5",
+      "fecha": "Thu, 19 Mar 2026 07:00:00 GMT",
+      "medio": "El Tiempo"
+    },
+    {
+      "titulo": "Feria Belleza y Salud cerró su edición 24 en Corferias con $1,78 millones de dólares en expectativas de negocio - Canal Trece",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUWVha1RLZWNfcW9yejF3LTQ5WEdJUXBoeG9aR3hGWHJmOV9pb2U1QWgxSmFDUVNRUjY3X3d5d1FJQWM2VVVFRTV2cFNNMlhvQlY3RFNxMmJLVTE5SFpEOFVyVUZ3UUhZRERVZkRhQXJEdlJjdGNGTkI1Ql9tNGNmbXdSSGlvblM0N1BNX3h0a003Y19rLXNOcTVBUHpTa3JfZGNDc3NXR3lsQXdSNTBUbGdaTVRuMVVsWkRsQU5xV1ZheUJoTWhmM0tDN0pFbnRIVkp0bFZVVVo0eHYtMWc?oc=5",
+      "fecha": "Sat, 22 Aug 2026 07:00:00 GMT",
+      "medio": "Canal Trece"
+    }
+  ]
 }
