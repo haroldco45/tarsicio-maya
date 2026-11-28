@@ -30,7 +30,7 @@
   <nav>
     <a href="#test" data-i18n="nav_test">El test</a>
     <a href="#episodios" data-i18n="nav_eps">Episodios</a>
-    <a href="#reels">Reels</a>
+    <a href="#videos">Videos</a>
   </nav>
   <button class="lang" id="lang" aria-label="Cambiar idioma">EN</button>
 </header>
@@ -41,7 +41,7 @@
     <div class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
     <p class="kicker" data-i18n="kicker">Humor Blu Radio · @tarsiciomaya</p>
     <h1><span data-i18n="h1a">¿Se está</span> <em data-i18n="h1b">poniendo</em> <span data-i18n="h1c">viejo?</span></h1>
-    <p class="lead" data-i18n="lead">Haga el test inspirado en la sección más famosa de Tarsicio, escuche los episodios de Blu y compártale el resultado a la familia.</p>
+    <p class="lead" data-i18n="lead">Haga el test inspirado en la sección más famosa de Tarsicio, escuche el último Voz Populi y compártale el resultado a la familia.</p>
     <div class="cta">
       <a class="btn primary" href="#test" data-i18n="cta_test">Hacer el test</a>
       <a class="btn ghost" href="#hoy" data-i18n="cta_hoy">Lo de hoy</a>
@@ -55,12 +55,16 @@
       <button class="btn small" id="refresh" data-i18n="refresh">Actualizar</button>
     </div>
     <p class="stamp" id="stamp"></p>
-    <a class="hoy-card" id="hoyCard" target="_blank" rel="noopener">
-      <span class="live"><b></b><span data-i18n="ultimo">Último episodio</span></span>
+    <div class="hoy-card" id="hoyCard">
+      <span class="live"><b></b><span data-i18n="ultimo">Último programa de Voz Populi</span></span>
       <h3 id="hoyTitle">…</h3>
-      <span class="listen" data-i18n="escuchar">Escuchar en Blu Radio →</span>
-    </a>
+      <p class="hoy-sub" id="hoySub"></p>
+      <audio id="hoyAudio" controls preload="none"></audio>
+      <a class="listen" id="hoyLink" target="_blank" rel="noopener" data-i18n="escuchar">Abrir el programa completo →</a>
+    </div>
+    <h3 class="sub-t" data-i18n="ult_t">Lo último de Tarsicio</h3>
     <div class="mini-grid" id="hoyNews"></div>
+    <a class="escena" id="escena" target="_blank" rel="noopener"><span class="kicker" data-i18n="escena_k">En escena 2026</span><h3 id="escenaT"></h3><p id="escenaX"></p></a>
   </section>
 
   <section class="test" id="test">
@@ -82,15 +86,21 @@
   </section>
 
   <section class="eps" id="episodios">
-    <div class="sec-head"><h2 data-i18n="eps_t">Episodios en Blu Radio</h2></div>
-    <input class="search" id="q" type="search" data-i18n-ph="buscar" placeholder="Buscar: natilla, enero, Maduro…">
+    <div class="sec-head"><h2 data-i18n="eps_t">Sus síntomas en Voz Populi</h2></div>
+    <input class="search" id="q" type="search" data-i18n-ph="buscar" placeholder="Buscar: parqueadero, buñuelos, pijama…">
     <div class="chips" id="chips">
       <button class="chip on" data-t="todos" data-i18n="todos">Todos</button>
       <button class="chip" data-t="viejo" data-i18n="t_viejo">Se está poniendo viejo</button>
       <button class="chip" data-t="navidad" data-i18n="t_navidad">Navidad</button>
-      <button class="chip" data-t="politica" data-i18n="t_politica">Política</button>
+      <button class="chip" data-t="clasicos" data-i18n="t_clasicos">Clásicos</button>
     </div>
     <ol class="list" id="list"></ol>
+  </section>
+
+  <section class="videos" id="videos">
+    <div class="sec-head"><h2 data-i18n="videos_t">Videos de su canal</h2></div>
+    <div class="video-grid" id="videoGrid"></div>
+    <a class="btn ghost wide" href="https://www.youtube.com/@TarsicioMaya" target="_blank" rel="noopener" data-i18n="yt">Ver el canal de YouTube</a>
   </section>
 
   <section class="reels" id="reels">

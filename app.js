@@ -6,10 +6,10 @@ const T = {
   es: {
     brand:'Tarsicio al aire', nav_test:'El test', nav_eps:'Episodios', kicker:'Humor Blu Radio · @tarsiciomaya',
     h1a:'¿Se está', h1b:'poniendo', h1c:'viejo?',
-    lead:'Haga el test inspirado en la sección más famosa de Tarsicio, escuche los episodios de Blu y compártale el resultado a la familia.',
-    cta_test:'Hacer el test', cta_hoy:'Lo de hoy', hoy_t:'Hoy con Tarsicio', refresh:'Actualizar', ultimo:'Último episodio',
-    escuchar:'Escuchar en Blu Radio →', test_t:'El test de Tarsicio', res_k:'Su resultado', share:'Compartir resultado',
-    wa:'Mandar por WhatsApp', again:'Repetir', eps_t:'Episodios en Blu Radio', buscar:'Buscar: natilla, enero, Maduro…',
+    lead:'Haga el test inspirado en la sección más famosa de Tarsicio, escuche el último Voz Populi y compártale el resultado a la familia.',
+    cta_test:'Hacer el test', cta_hoy:'Lo de hoy', hoy_t:'Hoy con Tarsicio', refresh:'Actualizar', ultimo:'Último programa de Voz Populi',
+    escuchar:'Abrir el programa completo →', ult_t:'Lo último de Tarsicio', escena_k:'En escena 2026', horario:'Voz Populi, lunes a viernes de 4 a 7 p. m. en Blu Radio', conT:'Con Tarsicio', videos_t:'Videos de su canal', yt:'Ver el canal de YouTube', sinVideos:'Los videos de su canal de YouTube aparecen aquí apenas el robot los traiga.', t_clasicos:'Clásicos', test_t:'El test de Tarsicio', res_k:'Su resultado', share:'Compartir resultado',
+    wa:'Mandar por WhatsApp', again:'Repetir', eps_t:'Sus síntomas en Voz Populi', buscar:'Buscar: parqueadero, buñuelos, pijama…',
     todos:'Todos', t_viejo:'Se está poniendo viejo', t_navidad:'Navidad', t_politica:'Política', t_otros:'Otros',
     reels_t:'Reels de @tarsiciomaya', ig:'Seguir a @tarsiciomaya en Instagram', news_t:'Tarsicio en las noticias',
     aviso:'App de fans, no oficial. Los audios, nombres y contenidos pertenecen a Tarsicio Maya y a Blu Radio; aquí solo los enlazamos para que más gente los disfrute.',
@@ -23,30 +23,30 @@ const T = {
       ['Joven de espíritu','Todavía aguanta la fiesta del 24 hasta el amanecer. Disfrute mientras dure.'],
       ['Empezando a madurar','Ya hay señales: la siesta le cae de maravilla y mira el recibo de la luz con desconfianza.'],
       ['Se está poniendo viejo','Tarsicio lo confirma: ya le gusta más enero que diciembre. Bienvenido al club.'],
-      ['¡Viejo certificado!','Gafas oscuras en el velorio, chanclas en la ducha y la droguería como plan de fin de semana. Felicitaciones.']
+      ['¡Viejo certificado!','Foto al parqueadero, pijama nueva para el paseo y buñuelos en freidora de aire. Felicitaciones.']
     ],
     q:[
+      'En el centro comercial, ¿le toma <em>foto al parqueadero</em> para acordarse dónde dejó el carro?',
+      'Cuando hace las tareas con los hijos, ¿ya son <em>ellos los que le enseñan</em>?',
+      'De un paseo, ¿lo que más lo emociona es <em>estrenar pijama</em>?',
+      '¿Le compra zapatos a los hijos <em>dos tallas más grandes</em>?',
+      'Cuando lo ven en una máquina del gimnasio, ¿<em>la gente se preocupa</em>?',
+      '¿Los buñuelos ya los hace <em>en la freidora de aire</em>?',
+      '¿Su plan de domingo en diciembre es <em>quitar la parafina con espátula</em>?',
       'Cuando le dan natilla, ¿come <em>solo un poquito</em> por el reflujo?',
       '¿Ya le gusta <em>más enero</em> que diciembre?',
-      '¿Ya no se le arruga la cara cuando <em>come limón</em>?',
       'Piensa en la fiesta del 24, pero ¿a medianoche <em>ya está dormido</em>?',
-      '¿Se queda dormido viendo televisión y se enoja si <em>le cambian el canal</em>?',
       '¿Pone luces en toda la casa pero <em>no las prende</em> pensando en el recibo?',
-      '¿En los velorios usa <em>gafas oscuras</em> para que no lo vean dormido?',
-      'Cuando se baña, ¿aprovecha para <em>lavar el baño</em>?',
-      'Llega a la droguería y ¿le provoca <em>comprar de todo</em>?',
-      '¿Usa <em>delantal</em> para lavar los platos?',
-      '¿Se baña <em>con chanclas</em>?',
-      '¿Lo primero que pregunta en una fiesta es <em>a qué horas termina</em>?'
+      'En carnavales, ¿le da pesar que <em>boten la maicena</em>?'
     ]
   },
   en: {
     brand:'Tarsicio on air', nav_test:'The quiz', nav_eps:'Episodes', kicker:'Blu Radio comedy · @tarsiciomaya',
     h1a:'Are you', h1b:'getting', h1c:'old?',
-    lead:'Take the quiz inspired by Tarsicio\'s most famous segment, listen to his Blu Radio episodes and share your result with the family.',
-    cta_test:'Take the quiz', cta_hoy:'Today', hoy_t:'Today with Tarsicio', refresh:'Refresh', ultimo:'Latest episode',
-    escuchar:'Listen on Blu Radio →', test_t:'Tarsicio\'s quiz', res_k:'Your result', share:'Share result',
-    wa:'Send on WhatsApp', again:'Try again', eps_t:'Episodes on Blu Radio', buscar:'Search: natilla, January, Maduro…',
+    lead:'Take the quiz inspired by Tarsicio\'s most famous segment, listen to the latest Voz Populi and share your result with the family.',
+    cta_test:'Take the quiz', cta_hoy:'Today', hoy_t:'Today with Tarsicio', refresh:'Refresh', ultimo:'Latest Voz Populi show',
+    escuchar:'Open the full show →', ult_t:'Latest from Tarsicio', escena_k:'On stage 2026', horario:'Voz Populi, Monday to Friday 4–7 p.m. on Blu Radio', conT:'With Tarsicio', videos_t:'Videos from his channel', yt:'Watch his YouTube channel', sinVideos:'Videos from his YouTube channel show up here as soon as the robot brings them.', t_clasicos:'Classics', test_t:'Tarsicio\'s quiz', res_k:'Your result', share:'Share result',
+    wa:'Send on WhatsApp', again:'Try again', eps_t:'His symptoms on Voz Populi', buscar:'Search: parking, buñuelos, pajamas…',
     todos:'All', t_viejo:'Getting old', t_navidad:'Christmas', t_politica:'Politics', t_otros:'Other',
     reels_t:'@tarsiciomaya reels', ig:'Follow @tarsiciomaya on Instagram', news_t:'Tarsicio in the news',
     aviso:'Unofficial fan app. Audio, names and content belong to Tarsicio Maya and Blu Radio; we only link to them so more people can enjoy them.',
@@ -60,21 +60,21 @@ const T = {
       ['Young at heart','You can still party on Christmas Eve until sunrise. Enjoy it while it lasts.'],
       ['Starting to mature','The signs are there: naps feel amazing and you eye the power bill suspiciously.'],
       ['You\'re getting old','Tarsicio confirms it: you like January more than December. Welcome to the club.'],
-      ['Certified old!','Sunglasses at wakes, flip-flops in the shower and the pharmacy as a weekend plan. Congratulations.']
+      ['Certified old!','Parking-spot photos, new pajamas for the trip and air-fried buñuelos. Congratulations.']
     ],
     q:[
+      'At the mall, do you <em>take a photo of your parking spot</em> to remember where you left the car?',
+      'Doing homework with your kids, are <em>they the ones teaching you</em>?',
+      'On a trip, is the most exciting part <em>wearing new pajamas</em>?',
+      'Do you buy your kids shoes <em>two sizes too big</em>?',
+      'When people see you on a gym machine, do they <em>get worried</em>?',
+      'Do you make buñuelos <em>in the air fryer</em> now?',
+      'Is your December Sunday plan <em>scraping candle wax with a spatula</em>?',
       'When they serve natilla, do you eat <em>just a little</em> because of reflux?',
       'Do you like <em>January more</em> than December?',
-      'Does your face no longer scrunch up when you <em>eat a lemon</em>?',
       'You plan for the Christmas Eve party, but are you <em>asleep by midnight</em>?',
-      'Do you fall asleep watching TV and get mad if someone <em>changes the channel</em>?',
       'Do you put up lights all over the house but <em>never turn them on</em> because of the bill?',
-      'Do you wear <em>sunglasses at wakes</em> so nobody sees you dozing?',
-      'When you shower, do you also <em>clean the bathroom</em>?',
-      'At the pharmacy, do you feel like <em>buying everything</em>?',
-      'Do you wear an <em>apron</em> to wash the dishes?',
-      'Do you shower <em>in flip-flops</em>?',
-      'At a party, is your first question <em>what time it ends</em>?'
+      'At carnival, does it hurt you to see them <em>waste the cornstarch</em>?'
     ]
   }
 };
@@ -82,14 +82,14 @@ const T = {
 let lang = (()=>{ try{return localStorage.getItem('tm_lang')||'es'}catch{return 'es'} })();
 const $ = (s)=>document.querySelector(s);
 const t = (k)=>T[lang][k];
-let EPS = [], NEWS = [], REELS = [], filtro = 'todos';
+let EPS = [], CLAS = [], DATA = {}, VIDS = [], NEWS = [], REELS = [], filtro = 'todos';
 
 function aplicarIdioma(){
   document.documentElement.lang = lang;
   document.querySelectorAll('[data-i18n]').forEach(el=>{ const v=t(el.dataset.i18n); if(typeof v==='string') el.textContent=v; });
   document.querySelectorAll('[data-i18n-ph]').forEach(el=>el.placeholder=t(el.dataset.i18nPh));
   $('#lang').textContent = lang==='es' ? 'EN' : 'ES';
-  pintarTicker(); pintarLista(); pintarNoticias(); pintarReels(); pintarStamp();
+  pintarTicker(); pintarHoy(); pintarLista(); pintarVideos(); pintarNoticias(); pintarReels(); pintarStamp();
   if(!enResultado) pintarPregunta(); else mostrarResultado();
 }
 $('#lang').onclick = ()=>{ lang = lang==='es'?'en':'es'; try{localStorage.setItem('tm_lang',lang)}catch{} aplicarIdioma(); };
@@ -103,35 +103,56 @@ async function cargar(archivo){
 }
 let actualizado = null;
 async function cargarTodo(){
-  const [e,n,r] = await Promise.all([cargar('data/episodios.json'),cargar('data/noticias.json'),cargar('data/reels.json')]);
-  if(e){ EPS = e.episodios||[]; actualizado = e.actualizado; }
-  if(n){ NEWS = n.noticias||[]; if(n.actualizado && (!actualizado || n.actualizado>actualizado)) actualizado = n.actualizado; }
+  const [e,n,r,v] = await Promise.all([cargar('data/episodios.json'),cargar('data/noticias.json'),cargar('data/reels.json'),cargar('data/videos.json')]);
+  if(e){ DATA = e; EPS = (e.tarsicio||[]).slice().sort((a,b)=>String(b.fecha||'').localeCompare(String(a.fecha||''))); CLAS = e.clasicos||[]; actualizado = e.actualizado; }
+  if(n){ NEWS = n.noticias||[]; }
   if(r){ REELS = r.reels||[]; }
-  pintarHoy(); pintarLista(); pintarNoticias(); pintarReels(); pintarTicker(); pintarStamp();
+  if(v){ VIDS = v.videos||[]; }
+  pintarHoy(); pintarLista(); pintarVideos(); pintarNoticias(); pintarReels(); pintarTicker(); pintarStamp();
 }
 function pintarStamp(){
   const ahora = new Date().toLocaleString(lang==='es'?'es-CO':'en-US',{timeZone:'America/Bogota',dateStyle:'medium',timeStyle:'short'});
   $('#stamp').textContent = `${t('act')}: ${ahora} (${t('hora')})`;
 }
+function fechaBonita(f){
+  if(!f) return '';
+  if(/^\d{4}$/.test(f)) return f;
+  const d = new Date(f.length===10 ? f+'T12:00:00-05:00' : f);
+  return isNaN(d) ? f : d.toLocaleDateString(lang==='es'?'es-CO':'en-US',{timeZone:'America/Bogota',day:'numeric',month:'short',year:'numeric'});
+}
 function pintarHoy(){
-  const e = EPS[0]; if(!e) return;
-  $('#hoyTitle').textContent = e.titulo; $('#hoyCard').href = e.url;
-  $('#hoyNews').innerHTML = EPS.slice(1,4).map(x=>`<a class="mini" href="${x.url}" target="_blank" rel="noopener">${esc(x.titulo)}<small>Blu Radio</small></a>`).join('');
+  const h = DATA.hoy;
+  if(h){
+    $('#hoyTitle').textContent = h.titulo;
+    $('#hoySub').innerHTML = (h.conTarsicio?`<b>${t('conT')}</b>`:'') + esc(t('horario'));
+    const a = $('#hoyAudio'); if(h.audio && a.dataset.src!==h.audio){ a.src=h.audio; a.dataset.src=h.audio; }
+    $('#hoyLink').href = h.url;
+  }
+  $('#hoyNews').innerHTML = EPS.slice(0,3).map(x=>`<a class="mini" href="${x.url}" target="_blank" rel="noopener"><span class="fecha">${fechaBonita(x.fecha)}</span><br>${esc(x.titulo)}</a>`).join('');
+  const es = DATA.escena;
+  if(es){ $('#escena').href=es.url; $('#escenaT').textContent=es.titulo; $('#escenaX').textContent = lang==='es'?es.texto_es:es.texto_en; }
+}
+function pintarVideos(){
+  $('#videoGrid').innerHTML = VIDS.length
+    ? VIDS.slice(0,6).map(v=>`<div class="v"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(v.id)}" title="${esc(v.titulo)}" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe><p>${esc(v.titulo)}<small>${fechaBonita(v.fecha)}</small></p></div>`).join('')
+    : `<div class="yt-empty">${t('sinVideos')}</div>`;
 }
 $('#refresh').onclick = async ()=>{ const b=$('#refresh'); b.disabled=true; b.style.opacity=.5; await cargarTodo(); b.disabled=false; b.style.opacity=1; };
 
 function esc(s){ return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
 
 function pintarTicker(){
-  const frases = EPS.filter(e=>/viejo/i.test(e.titulo)).slice(0,8).map(e=>e.titulo.replace(/\s*[.…]+\s*¡Se está poniendo viejo!.*$/i,''));
+  const frases = EPS.filter(e=>/viej/i.test(e.titulo)).slice(0,10).map(e=>e.titulo.replace(/\s*[.…]+\s*['¡]*Se está poniendo viej[oa]!?.*$/i,''));
   const base = (frases.length?frases:T.es.q.map(q=>q.replace(/<[^>]+>/g,''))).map(f=>`<span>${esc(f)}… <b>${lang==='es'?'¡se está poniendo viejo!':'you\'re getting old!'}</b></span>`).join('');
   $('#ticker').innerHTML = base + base;
 }
 
 function pintarLista(){
-  const q = ($('#q').value||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
-  const items = EPS.filter(e=>(filtro==='todos'||e.tema===filtro) && e.titulo.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').includes(q));
-  $('#list').innerHTML = items.length ? items.map(e=>`<li><a href="${e.url}" target="_blank" rel="noopener"><span><span class="t">${esc(e.titulo)}</span><span class="tag">${t('t_'+(e.tema||'otros'))||''}</span></span></a></li>`).join('') : `<p class="empty">${t('sinRes')}</p>`;
+  const norm = (x)=>x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+  const q = norm($('#q').value||'');
+  const base = filtro==='clasicos' ? CLAS : EPS.filter(e=>filtro==='todos'||e.tema===filtro);
+  const items = base.filter(e=>norm(e.titulo).includes(q));
+  $('#list').innerHTML = items.length ? items.map(e=>`<li><a href="${e.url}" target="_blank" rel="noopener"><span><span class="t">${esc(e.titulo)}</span><span class="tag">${e.fecha?`<b>${fechaBonita(e.fecha)}</b> · `:''}${t('t_'+(filtro==='clasicos'?'clasicos':(e.tema||'otros')))||''}</span></span></a></li>`).join('') : `<p class="empty">${t('sinRes')}</p>`;
 }
 $('#q').addEventListener('input', pintarLista);
 $('#chips').addEventListener('click', ev=>{

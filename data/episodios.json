@@ -1,16 +1,43 @@
 {
-  "actualizado": "2026-11-28T05:15:00-05:00",
-  "fuente": "https://www.bluradio.com/podcast/humor/tarsicio-maya",
-  "episodios": [
-    {"titulo": "'Farc-Book' y 'Putin-Tok': los nombres que propone 'Maduro' para la nueva red social", "url": "https://www.bluradio.com/podcast/humor/tarsicio-maya/farc-book-y-putin-tok-los-nombres-que-propone-maduro-para-la-nueva-red-social", "tema": "politica"},
-    {"titulo": "Si cuando le dan natilla solo come un poquito porque le da reflujo... ¡Se está poniendo viejo!", "url": "https://www.bluradio.com/podcast/humor/tarsicio-maya/si-cuando-le-dan-natilla-solo-come-un-poquito-porque-le-da-reflujo-se-esta-poniendo-viejo", "tema": "viejo"},
-    {"titulo": "Si ya le gusta más enero que diciembre… ¡Se está poniendo viejo!", "url": "https://www.bluradio.com/podcast/humor/tarsicio-maya/si-ya-le-gusta-mas-enero-que-diciembre-se-esta-poniendo-viejo", "tema": "viejo"},
-    {"titulo": "Si ya no se le arruga la cara cuando come limón... ¡Se está poniendo viejo!", "url": "https://www.bluradio.com/podcast/humor/tarsicio-maya/si-ya-no-se-le-arruga-la-cara-cuando-come-limon-se-esta-poniendo-viejo-tarsicio", "tema": "viejo"},
-    {"titulo": "Si piensa en la fiesta del 24 de diciembre, pero a medianoche se duerme... ¡Se está poniendo viejo!", "url": "https://www.bluradio.com/podcast/humor/tarsicio-maya/si-piensa-en-la-fiesta-del-24-de-diciembre-pero-a-medianoche-se-duerme-se-esta-poniendo-viejo-tarsicio", "tema": "viejo"},
-    {"titulo": "Si se queda dormido viendo televisión y se enoja si le cambian el canal… ¡Se está poniendo viejo!", "url": "https://www.bluradio.com/podcast/humor/tarsicio-maya/si-se-queda-dormido-viendo-television-y-se-enoja-si-le-cambian-el-canal-se-esta-poniendo-viejo", "tema": "viejo"},
-    {"titulo": "Si pone luces en toda la casa, pero no las prende pensando en el recibo... ¡Se está poniendo viejo!", "url": "https://www.bluradio.com/podcast/humor/tarsicio-maya/si-pone-luces-en-toda-la-casa-pero-no-las-prende-pensando-en-el-recibo-se-esta-poniendo-viejo", "tema": "viejo"},
+  "actualizado": "2026-11-28T05:30:00-05:00",
+  "fuente": "https://omny.fm/shows/voz-populi",
+  "hoy": {
+    "titulo": "Voz Populi de BLU Radio · 27 de noviembre de 2026",
+    "fecha": "2026-11-28T00:32:12Z",
+    "url": "https://omny.fm/shows/voz-populi/voz-populi-de-blu-radio-podcast-2026-11-27",
+    "audio": "https://traffic.omny.fm/d/clips/1fc614ef-7db7-429f-a252-a989012fd0c6/433645cd-360e-4d3e-9841-aa420157a34d/99505b09-18cc-47b2-87ba-b5100003c9cd/audio.mp3",
+    "conTarsicio": false
+  },
+  "programas": [
+    {"titulo": "Voz Populi · 27 nov 2026", "fecha": "2026-11-28T00:32:12Z", "url": "https://omny.fm/shows/voz-populi/voz-populi-de-blu-radio-podcast-2026-11-27", "audio": "https://traffic.omny.fm/d/clips/1fc614ef-7db7-429f-a252-a989012fd0c6/433645cd-360e-4d3e-9841-aa420157a34d/99505b09-18cc-47b2-87ba-b5100003c9cd/audio.mp3"},
+    {"titulo": "Voz Populi · 26 nov 2026", "fecha": "2026-11-27T00:31:15Z", "url": "https://omny.fm/shows/voz-populi/voz-populi-de-blu-radio-podcast-2026-11-26", "audio": "https://traffic.omny.fm/d/clips/1fc614ef-7db7-429f-a252-a989012fd0c6/433645cd-360e-4d3e-9841-aa420157a34d/b5d3aba0-e909-49e8-943b-b50f000382c7/audio.mp3"},
+    {"titulo": "Voz Populi · 25 nov 2026", "fecha": "2026-11-26T00:32:31Z", "url": "https://omny.fm/shows/voz-populi/voz-populi-de-blu-radio-podcast-2026-11-25", "audio": "https://traffic.omny.fm/d/clips/1fc614ef-7db7-429f-a252-a989012fd0c6/433645cd-360e-4d3e-9841-aa420157a34d/80c76aca-4e98-4278-8ab3-b50e00033b7e/audio.mp3"},
+    {"titulo": "Voz Populi · 24 nov 2026", "fecha": "2026-11-25T00:37:55Z", "url": "https://omny.fm/shows/voz-populi/voz-populi-de-blu-radio-podcast-2026-11-24", "audio": "https://traffic.omny.fm/d/clips/1fc614ef-7db7-429f-a252-a989012fd0c6/433645cd-360e-4d3e-9841-aa420157a34d/a675067e-1489-439a-a84d-b50d0002f4ad/audio.mp3"}
+  ],
+  "tarsicio": [
+    {"titulo": "En el hogar geriátrico «Mis Últimos Pasos» lo estamos esperando: 'Tarsicio Maya'", "fecha": "2026", "url": "https://omny.fm/shows/voz-populi/en-el-hogar-geri-trico-mis-ltimos-pasos-lo-estamos", "tema": "viejo"},
+    {"titulo": "Si en el centro comercial le toma foto al parqueadero para acordarse dónde dejó el carro... ¡Se está poniendo viejo!", "fecha": "2024-10-25", "url": "https://www.bluradio.com/podcast/humor/voz-populi/si-en-el-centro-comercial-le-toma-foto-al-parqueadero-para-acordarse-donde-dejo-el-carro-se-esta-poniendo-viejo-tarsicio", "tema": "viejo"},
+    {"titulo": "Si el plan del domingo será quitar la parafina con una espátula... ¡Se está poniendo viejo!", "fecha": "2024", "url": "https://www.bluradio.com/podcast/humor/voz-populi/si-su-plan-del-domingo-sera-quitar-la-parafina-con-una-espatula-se-esta-poniendo-viejo", "tema": "navidad"},
+    {"titulo": "Si lamenta que boten la maicena en los carnavales... ¡Se está poniendo vieja!", "fecha": "2025", "url": "https://www.bluradio.com/podcast/humor/voz-populi/si-lamenta-que-boten-la-maicena-en-los-carnavales-se-esta-poniendo-vieja-tarsicio", "tema": "viejo"},
+    {"titulo": "Si le compra zapatos al hijo dos tallas más grandes... ¡Se está poniendo viejo!", "fecha": "2024", "url": "https://www.bluradio.com/podcast/humor/voz-populi/si-le-compra-zapatos-al-hijo-dos-tallas-mas-grandes-se-esta-poniendo-viejo-tarsicio", "tema": "viejo"},
+    {"titulo": "Si cuando empiezan los deportes cambia de canal... ¡Se está poniendo vieja!", "fecha": "2024", "url": "https://www.bluradio.com/podcast/humor/voz-populi/si-cuando-empiezan-los-deportes-cambia-de-canal-se-esta-poniendo-vieja-tarsicio", "tema": "viejo"},
+    {"titulo": "Si cuando lo ven en una máquina del gimnasio se preocupan... ¡Se está poniendo viejo!", "fecha": "2024", "url": "https://www.bluradio.com/podcast/humor/voz-populi/si-cuando-lo-ven-en-una-maquina-del-gimnasio-de-preocupan-se-esta-poniendo-viejo-tarsicio", "tema": "viejo"},
+    {"titulo": "Si los buñuelos los hace en la freidora... ¡Se está poniendo viejo!", "fecha": "2023", "url": "https://www.bluradio.com/podcast/humor/voz-populi/si-los-bunuelos-los-hace-en-la-freidora-se-esta-poniendo-viejo-tarsicio", "tema": "navidad"},
+    {"titulo": "Si cuando hace las tareas con los hijos ya son ellos los que le enseñan... ¡Se está poniendo viejo!", "fecha": "2023-10-09", "url": "https://www.bluradio.com/podcast/humor/voz-populi/si-cuando-hace-las-tareas-con-los-hijos-ya-son-ellos-los-que-le-ensenan-se-esta-poniendo-viejo-tarsicio", "tema": "viejo"},
+    {"titulo": "Si lo que más lo emociona de un paseo es estrenar pijama... ¡Se está poniendo viejo!", "fecha": "2023", "url": "https://www.bluradio.com/podcast/humor/voz-populi/si-lo-que-lo-emociona-mas-en-un-paseo-es-estrenar-pijama-se-esta-poniendo-viejo-tarsicio", "tema": "viejo"}
+  ],
+  "clasicos": [
+    {"titulo": "Si cuando le dan natilla solo come un poquito porque le da reflujo... ¡Se está poniendo viejo!", "url": "https://www.bluradio.com/podcast/humor/tarsicio-maya/si-cuando-le-dan-natilla-solo-come-un-poquito-porque-le-da-reflujo-se-esta-poniendo-viejo", "tema": "navidad"},
+    {"titulo": "Si ya le gusta más enero que diciembre… ¡Se está poniendo viejo!", "url": "https://www.bluradio.com/podcast/humor/tarsicio-maya/si-ya-le-gusta-mas-enero-que-diciembre-se-esta-poniendo-viejo", "tema": "navidad"},
+    {"titulo": "Si piensa en la fiesta del 24 de diciembre, pero a medianoche se duerme... ¡Se está poniendo viejo!", "url": "https://www.bluradio.com/podcast/humor/tarsicio-maya/si-piensa-en-la-fiesta-del-24-de-diciembre-pero-a-medianoche-se-duerme-se-esta-poniendo-viejo-tarsicio", "tema": "navidad"},
+    {"titulo": "Si pone luces en toda la casa, pero no las prende pensando en el recibo... ¡Se está poniendo viejo!", "url": "https://www.bluradio.com/podcast/humor/tarsicio-maya/si-pone-luces-en-toda-la-casa-pero-no-las-prende-pensando-en-el-recibo-se-esta-poniendo-viejo", "tema": "navidad"},
     {"titulo": "Si en los velorios usa gafas oscuras para que no lo vean dormido... ¡Se está poniendo viejo!", "url": "https://www.bluradio.com/podcast/humor/tarsicio-maya/si-en-los-velorios-usa-gafas-oscuras-para-que-no-lo-vean-dormido-se-esta-poniendo-viejo", "tema": "viejo"},
-    {"titulo": "Si cuando se baña aprovecha para lavar el baño... ¡Se está poniendo viejo!", "url": "https://www.bluradio.com/podcast/humor/tarsicio-maya/si-cuando-se-bana-aprovecha-para-lavar-el-bano-se-esta-poniendo-viejo", "tema": "viejo"},
-    {"titulo": "Si llega a la droguería y le provoca comprar de todo... ¡Se está poniendo viejo!", "url": "https://www.bluradio.com/podcast/humor/tarsicio-maya/si-llega-a-la-drogueria-y-le-provoca-comprar-de-todo-se-esta-poniendo-viejo-tarsicio", "tema": "viejo"}
-  ]
+    {"titulo": "Si cuando se baña aprovecha para lavar el baño... ¡Se está poniendo viejo!", "url": "https://www.bluradio.com/podcast/humor/tarsicio-maya/si-cuando-se-bana-aprovecha-para-lavar-el-bano-se-esta-poniendo-viejo", "tema": "viejo"}
+  ],
+  "escena": {
+    "titulo": "Los Andropáusicos",
+    "texto_es": "En 2026 Tarsicio se sumó al show de humor Los Andropáusicos, con el chef Jorge Rausch, Fernando «el Flaco» Solórzano y el urólogo Jorge Lambis, sobre la vida de los hombres después de los 40.",
+    "texto_en": "In 2026 Tarsicio joined the comedy show Los Andropáusicos with chef Jorge Rausch, Fernando 'el Flaco' Solórzano and urologist Jorge Lambis, about men's lives after 40.",
+    "url": "https://www.elcolombiano.com/entretenimiento/los-andropausicos-show-medellin-LD41241974"
+  }
 }
